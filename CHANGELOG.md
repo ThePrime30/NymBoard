@@ -16,7 +16,7 @@ First public release.
 - "Switch keyboard app" in Settings → Typing & keys, and in the Text editing panel.
 
 ### Changed
-- Cursor movement is grapheme-safe: it never splits Bangla conjuncts (ক্ষ, ক্রা), ZWJ/ZWNJ sequences or emoji.
+- Cursor movement is grapheme-safe: it never splits conjuncts, ZWJ/ZWNJ sequences or emoji.
 - The accent colour now tints the pressed-key glow, the Enter key, caps lock, the Select toggle, clipboard pins and the suggestion highlight.
 - Swipe-to-switch language on the space bar is removed; a quick swipe does nothing.
 
@@ -52,8 +52,8 @@ First public release.
 ## [1.0.1] - 2026-12-29 (test build)
 - Fixed the keyboard taking the full screen height.
 - Glass design as the default.
-- Language list: English, Bangla Phonetic, Bangla Probhat, Hindi, Arabic, Spanish and Urdu.
+- Language list: English, Arabic, Spanish, Hindi, Urdu, Bangla Phonetic and Bangla Probhat.
 - Requires Android 12 or later.
 
 ## [1.0.0] - 2026-12-29 (test build)
-- First build: Bangla Phonetic (Avro-style) and Probhat, English and more languages, suggestions, emoji, clipboard, voice typing and themes. No INTERNET permission.
+- First build: English and more languages, including Bangla Phonetic (Avro-style) and Probhat, suggestions, emoji, clipboard, voice typing and themes. No INTERNET permission.

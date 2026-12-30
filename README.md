@@ -4,8 +4,8 @@
 
 <h1 align="center">NymBoard</h1>
 
-<p align="center"><strong>The private keyboard for Bangla and English.</strong><br>
-A free Android keyboard with no internet permission, Bangla Probhat and Phonetic layouts, and a glass design.</p>
+<p align="center"><strong>The private multi-language keyboard.</strong><br>
+A free Android keyboard with no internet permission for English, Arabic, Spanish, Hindi, Urdu and Bangla, with a glass design.</p>
 
 <p align="center">
   <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.7/NymBoard-v1.0.7.apk"><b>Download NymBoard v1.0.7 (APK)</b></a> ·
@@ -18,17 +18,18 @@ A free Android keyboard with no internet permission, Bangla Probhat and Phonetic
 
 ## What is NymBoard?
 
-NymBoard is an on-screen keyboard (input method) for Android 12 and later. It is built for people who type in Bangla and English every day, and it also types Hindi, Arabic, Spanish and Urdu.
+NymBoard is an on-screen keyboard (input method) for Android 12 and later. It is built for people who type in more than one language: it types English, Arabic, Spanish, Hindi, Urdu and Bangla, and you switch between them by holding the space bar.
 
 NymBoard has **no INTERNET permission**. Android itself stops it from opening any network connection, so what you type, your clipboard and your settings cannot be sent anywhere by the keyboard.
 
 ## Features
 
 ### Languages
-- **Bangla Probhat**: the full Probhat layout with shift hints. Long-press র for র্ (reph), ড় and ্র (র-ফলা).
-- **Bangla Phonetic** (Avro-style): type Bangla with English letters, with a candidate strip and Bangla suggestions.
 - **English** with word suggestions, and QWERTY, QWERTZ, AZERTY, Colemak or Dvorak layouts.
-- **Hindi** (InScript), **Arabic**, **Spanish** and **Urdu** (Phonetic).
+- **Arabic** and **Spanish**.
+- **Hindi** (InScript) and **Urdu** (Phonetic).
+- **Bangla Phonetic** (Avro-style): type Bangla with English letters, with a candidate strip and Bangla suggestions.
+- **Bangla Probhat**: the full Probhat layout with shift hints. Long-press র for র্ (reph), ড় and ্র (র-ফলা).
 - The Bangla pages use **।** as the full stop, and a double space types "। ". Bangla digits on the number row.
 
 ### Typing and cursor control
@@ -36,7 +37,7 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 - **Hold space to switch language**: hold the space bar for half a second and release. A bubble shows the next language.
 - **Hold and drag the space bar** to slide the cursor through your text.
 - **Volume keys move the cursor** while the keyboard is open (Volume Down = left, Volume Up = right). You can turn this off.
-- Cursor movement is grapheme-safe: it never splits Bangla conjuncts such as ক্ষ or ক্রা, or an emoji.
+- Cursor movement is grapheme-safe: it never splits a conjunct or an emoji.
 - **Text editing panel**: Select all, Copy, Cut, Paste, a Select toggle, arrows, Home, End and delete, on large keys.
 - Swipe left from the delete key to delete whole words.
 
