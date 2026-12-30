@@ -107,6 +107,6 @@ NymBoard is signed with the same key as NymBrows.
 
 ## License
 
-This repository holds NymBoard's release builds, documentation and website. The app's source code is not published here. See [LICENSE](LICENSE) (GNU GPL-3.0). Copyright © 2026 ThePrime30.
+This repository holds NymBoard's release builds, documentation and website. The app's source code is not published here. NymBoard is free to use and share (freeware, all rights reserved). See [LICENSE](LICENSE). Copyright © 2026 ThePrime30.
 
 Android is a trademark of Google LLC. NymBoard is not affiliated with Google.
