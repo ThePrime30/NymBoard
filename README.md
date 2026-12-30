@@ -8,7 +8,7 @@
 A free Android keyboard with no internet permission for English, Arabic, Spanish, Hindi, Urdu and Bangla, with a glass design.</p>
 
 <p align="center">
-  <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.7/NymBoard-v1.0.7.apk"><b>Download NymBoard v1.0.7 (APK)</b></a> ·
+  <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk"><b>Download NymBoard v1.0.8 (APK)</b></a> ·
   <a href="https://theprime30.github.io/NymBoard/">Website</a> ·
   <a href="https://github.com/ThePrime30/NymBoard/releases">All releases</a> ·
   <a href="https://t.me/NymBrows">Telegram</a>
@@ -65,7 +65,7 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 
 ## Install
 
-1. Download **[NymBoard-v1.0.7.apk](https://github.com/ThePrime30/NymBoard/releases/download/v1.0.7/NymBoard-v1.0.7.apk)** on your phone.
+1. Download **[NymBoard-v1.0.8.apk](https://github.com/ThePrime30/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk)** on your phone.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Open **NymBoard**. Its setup screen has three steps: **Turn on** NymBoard in Android's keyboard settings, **Select** it as your keyboard, and (optional) allow the microphone for voice typing.
 4. Android shows its standard notice that a keyboard can read the text you type. NymBoard has no internet permission, so that text never leaves your phone through it.
@@ -78,16 +78,16 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 
 | | |
 |---|---|
-| File | `NymBoard-v1.0.7.apk` |
-| Version | 1.0.7 (versionCode 8) |
+| File | `NymBoard-v1.0.8.apk` |
+| Version | 1.0.8 (versionCode 9) |
 | Package | `com.nymboard.app` |
 | Size | 12,009,458 bytes |
-| SHA-256 | `d1b26307f762535b56c86be196f3306437ca5f589c975acaabbd64d773474dfb` |
+| SHA-256 | `570dcc2bd357eba0b75592466a16fa3ec4bfc7b6609185468a4807d7ab16eecd` |
 | Signing certificate SHA-256 | `42a71ca8d059f63c3217782e3cc1ae13b80e500d11c772afcf7005b446701679` |
 
 ```sh
-sha256sum NymBoard-v1.0.7.apk
-apksigner verify --print-certs NymBoard-v1.0.7.apk
+sha256sum NymBoard-v1.0.8.apk
+apksigner verify --print-certs NymBoard-v1.0.8.apk
 ```
 
 NymBoard is signed with the same key as NymBrows.

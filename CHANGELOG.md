@@ -2,6 +2,11 @@
 
 All notable changes to NymBoard. Version 1.0.7 is the first public release; 1.0.0 to 1.0.6 were test builds that were not published.
 
+## [1.0.8] - 2026-12-30 (versionCode 9)
+
+### Added
+- Contact links (X, Instagram, email) at the bottom of Settings.
+
 ## [1.0.7] - 2026-12-30 (versionCode 8)
 
 First public release.
