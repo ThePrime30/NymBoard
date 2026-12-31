@@ -2,6 +2,17 @@
 
 All notable changes to NymBoard. Version 1.0.7 is the first public release; 1.0.0 to 1.0.6 were test builds that were not published.
 
+## [1.0.9] - 2026-12-31 (versionCode 10)
+
+### Added
+- Swipe the space bar left or right to switch to the previous or next enabled language.
+- `<` and `>` keys on the second symbols page. ® and ™ are now on © long-press.
+
+### Changed
+- Space bar arrows ◀ ▶ now need a double tap to move the cursor, so a stray touch near the edge types a space instead. Hold the second tap to repeat.
+- Languages are listed as English, Spanish, Arabic, Urdu, Hindi, then Bangla. New installs start with English only; add more in Settings.
+- Probhat: long-press য় now opens on য, with য-ফলা (্য) beside it.
+
 ## [1.0.8] - 2026-12-30 (versionCode 9)
 
 ### Added

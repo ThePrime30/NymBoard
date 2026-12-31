@@ -5,10 +5,10 @@
 <h1 align="center">NymBoard</h1>
 
 <p align="center"><strong>The private multi-language keyboard.</strong><br>
-A free Android keyboard with no internet permission for English, Arabic, Spanish, Hindi, Urdu and Bangla, with a glass design.</p>
+A free Android keyboard with no internet permission for English, Spanish, Arabic, Urdu, Hindi and Bangla, with a glass design.</p>
 
 <p align="center">
-  <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk"><b>Download NymBoard v1.0.8 (APK)</b></a> ·
+  <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk"><b>Download NymBoard v1.0.9 (APK)</b></a> ·
   <a href="https://theprime30.github.io/NymBoard/">Website</a> ·
   <a href="https://github.com/ThePrime30/NymBoard/releases">All releases</a> ·
   <a href="https://t.me/NymBrows">Telegram</a>
@@ -18,7 +18,7 @@ A free Android keyboard with no internet permission for English, Arabic, Spanish
 
 ## What is NymBoard?
 
-NymBoard is an on-screen keyboard (input method) for Android 12 and later. It is built for people who type in more than one language: it types English, Arabic, Spanish, Hindi, Urdu and Bangla, and you switch between them by holding the space bar.
+NymBoard is an on-screen keyboard (input method) for Android 12 and later. It is built for people who type in more than one language: it types English, Spanish, Arabic, Urdu, Hindi and Bangla, and you switch between them by holding the space bar.
 
 NymBoard has **no INTERNET permission**. Android itself stops it from opening any network connection, so what you type, your clipboard and your settings cannot be sent anywhere by the keyboard.
 
@@ -33,7 +33,8 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 - The Bangla pages use **।** as the full stop, and a double space types "। ". Bangla digits on the number row.
 
 ### Typing and cursor control
-- **Space bar arrows**: tap ◀ or ▶ at the ends of the space bar to move the cursor one letter. Hold to repeat.
+- **Space bar arrows**: double-tap ◀ or ▶ at the ends of the space bar to move the cursor one letter; hold the second tap to repeat. A single touch types a space.
+- **Swipe the space bar** left or right to switch to the previous or next language.
 - **Hold space to switch language**: hold the space bar for half a second and release. A bubble shows the next language.
 - **Hold and drag the space bar** to slide the cursor through your text.
 - **Volume keys move the cursor** while the keyboard is open (Volume Down = left, Volume Up = right). You can turn this off.
@@ -65,7 +66,7 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 
 ## Install
 
-1. Download **[NymBoard-v1.0.8.apk](https://github.com/ThePrime30/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk)** on your phone.
+1. Download **[NymBoard-v1.0.9.apk](https://github.com/ThePrime30/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk)** on your phone.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Open **NymBoard**. Its setup screen has three steps: **Turn on** NymBoard in Android's keyboard settings, **Select** it as your keyboard, and (optional) allow the microphone for voice typing.
 4. Android shows its standard notice that a keyboard can read the text you type. NymBoard has no internet permission, so that text never leaves your phone through it.
@@ -78,16 +79,16 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 
 | | |
 |---|---|
-| File | `NymBoard-v1.0.8.apk` |
-| Version | 1.0.8 (versionCode 9) |
+| File | `NymBoard-v1.0.9.apk` |
+| Version | 1.0.9 (versionCode 10) |
 | Package | `com.nymboard.app` |
 | Size | 12,009,458 bytes |
-| SHA-256 | `570dcc2bd357eba0b75592466a16fa3ec4bfc7b6609185468a4807d7ab16eecd` |
+| SHA-256 | `d0f39ff35ea9175b57e62268cd07d98184a1bbaf536babfb79fdec4c5f6edc32` |
 | Signing certificate SHA-256 | `42a71ca8d059f63c3217782e3cc1ae13b80e500d11c772afcf7005b446701679` |
 
 ```sh
-sha256sum NymBoard-v1.0.8.apk
-apksigner verify --print-certs NymBoard-v1.0.8.apk
+sha256sum NymBoard-v1.0.9.apk
+apksigner verify --print-certs NymBoard-v1.0.9.apk
 ```
 
 NymBoard is signed with the same key as NymBrows.
