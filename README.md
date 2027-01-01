@@ -8,9 +8,9 @@
 A free Android keyboard with no internet permission for English, Spanish, Arabic, Urdu, Hindi and Bangla, with a glass design.</p>
 
 <p align="center">
-  <a href="https://github.com/ThePrime30/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk"><b>Download NymBoard v1.0.9 (APK)</b></a> ·
-  <a href="https://theprime30.github.io/NymBoard/">Website</a> ·
-  <a href="https://github.com/ThePrime30/NymBoard/releases">All releases</a> ·
+  <a href="https://github.com/llc71/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk"><b>Download NymBoard v1.0.9 (APK)</b></a> ·
+  <a href="https://llc71.github.io/NymBoard/">Website</a> ·
+  <a href="https://github.com/llc71/NymBoard/releases">All releases</a> ·
   <a href="https://t.me/NymBrows">Telegram</a>
 </p>
 
@@ -66,7 +66,7 @@ NymBoard has **no INTERNET permission**. Android itself stops it from opening an
 
 ## Install
 
-1. Download **[NymBoard-v1.0.9.apk](https://github.com/ThePrime30/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk)** on your phone.
+1. Download **[NymBoard-v1.0.9.apk](https://github.com/llc71/NymBoard/releases/download/v1.0.9/NymBoard-v1.0.9.apk)** on your phone.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Open **NymBoard**. Its setup screen has three steps: **Turn on** NymBoard in Android's keyboard settings, **Select** it as your keyboard, and (optional) allow the microphone for voice typing.
 4. Android shows its standard notice that a keyboard can read the text you type. NymBoard has no internet permission, so that text never leaves your phone through it.
@@ -99,16 +99,16 @@ NymBoard is signed with the same key as NymBrows.
 - Instagram: https://www.instagram.com/_vexo69/
 - X: https://x.com/xos71
 - Email: xos71@hotmail.com
-- Bug reports: [GitHub Issues](https://github.com/ThePrime30/NymBoard/issues)
+- Bug reports: [GitHub Issues](https://github.com/llc71/NymBoard/issues)
 
 ## More from Nym
 
-- [NymBrows](https://theprime30.github.io/NymBrows/): fast, private Android browser
-- [NymRec](https://theprime30.github.io/NymRec/): high-refresh-rate screen recorder
-- [eveAI](https://theprime30.github.io/eveAI/): AI chat with your own API keys
+- [NymBrows](https://llc71.github.io/NymBrows/): fast, private Android browser
+- [NymRec](https://llc71.github.io/NymRec/): high-refresh-rate screen recorder
+- [eveAI](https://llc71.github.io/eveAI/): AI chat with your own API keys
 
 ## License
 
-This repository holds NymBoard's release builds, documentation and website. The app's source code is not published here. NymBoard is free to use and share (freeware, all rights reserved). See [LICENSE](LICENSE). Copyright © 2026 ThePrime30.
+This repository holds NymBoard's release builds, documentation and website. The app's source code is not published here. NymBoard is free to use and share (freeware, all rights reserved). See [LICENSE](LICENSE). Copyright © 2026 llc71.
 
 Android is a trademark of Google LLC. NymBoard is not affiliated with Google.
