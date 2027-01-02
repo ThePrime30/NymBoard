@@ -105,7 +105,7 @@ NymBoard is signed with the same key as NymBrows.
 
 - [NymBrows](https://llc71.github.io/NymBrows/): fast, private Android browser
 - [NymRec](https://llc71.github.io/NymRec/): high-refresh-rate screen recorder
-- [eveAI](https://llc71.github.io/eveAI/): AI chat with your own API keys
+- [NymAsk](https://llc71.github.io/NymAsk/): free AI answers with live web sources, no API key needed (formerly eveAI)
 
 ## License
 
